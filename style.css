@@ -1,0 +1,100 @@
+* {
+    font-family:'Times New Roman', Times, serif;
+}
+
+h1,
+h2 {
+    text-align:center;
+}
+
+.page {
+    text-align:center;
+    width:80%;
+    margin-left:10%;
+}
+
+.grid {
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card {
+    background:white;
+    width:200px;
+    min-height:170px;
+    padding:20px;
+    border-radius:14px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.08);
+    display:flex;
+    flex-direction:column;
+}
+
+.edit,
+.delete {
+    display:inline-block;
+    padding:8px 12px;
+    margin:6px;
+    border-radius:7px;
+}
+
+.edit {
+    background-color:rgb(13, 32, 97);
+    margin-top:auto;
+}
+
+.delete {
+    background-color:rgb(192, 0, 0);
+    margin-top:auto;
+}
+
+.edit a,
+.delete a {
+    color:white;
+    text-decoration:none;
+}
+
+form {
+    height:220px;
+    width:250px;
+    margin:30px auto;
+    box-shadow:0 4px 14px rgba(0,0,0,0.08);
+    border-radius:12px;
+    display:grid;
+    align-content:center;
+    justify-content:center;
+}
+
+select {
+    border-radius:8px;
+    width:180px;
+    height:50px;
+    font-size:15px;
+}
+
+.add {
+    background-color:green;
+    color:white;
+    margin-top:20px;
+    font-size:15px;
+    border-radius:7px;
+    padding:15px;
+    border:none;
+}
+
+.info {
+    background:#eef2ff;
+    padding:14px;
+    border-radius:10px;
+    max-width:650px;
+    margin:15px auto;
+}
+
+.back {
+    display:inline-block;
+    margin-top:20px;
+    color:rgb(13, 32, 97);
+    font-weight:bold;
+}
